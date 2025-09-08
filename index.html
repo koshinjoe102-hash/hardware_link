@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link href="images/edulogo.ico" rel="shortcut icon">
+<link href="css/game.css" rel="stylesheet" type="text/css">
+<meta name="viewport" content="width=device-width, minimum-scale=1.0">
+<title>硬體連連看</title>
+<script src="js/easeljs-0.8.2.min.js"></script>
+<script src="js/tweenjs-0.6.2.min.js"></script>
+<script src="js/preloadjs-0.6.2.min.js"></script>
+<script src="js/soundjs-0.6.2.min.js"></script>
+<script src="js/jquery-1.12.0.min.js"></script>
+<script src="js/game.js"></script>
+</head>
+<body style="background-color:#D4D4D4">
+<div id="parent">
+    <div id="wrapper">
+        <canvas id="canvas" width="1366" height="768">
+          <p>您的瀏覽器可能不支援</p>
+          <p>請使用以下瀏覽器與版本</p>
+          <p><img src="images/demand.jpg" width="884" height="84" alt="畫布需求"></p>
+        </canvas>
+        
+        <input id="input_min" type="number" oninput="changeInputMin()">
+        <input id="input_max" type="number" oninput="changeInputMax()">
+    </div>
+</div>
+<script src="js/gamemain.js"></script>
+</body>
+</html>
